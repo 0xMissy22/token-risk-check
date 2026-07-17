@@ -1,0 +1,7 @@
+name = "token-risk-check"
+version = "0.1.0"
+description = "Check Solana token safety: mint/freeze authority, Token-2022 extensions, holder concentration"
+author = "0xMissy"
+wasm_path = "token-risk-check.wasm"
+capabilities = ["tool"]
+permissions = ["config_read", "http_client"]
